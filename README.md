@@ -64,6 +64,18 @@ app/src/main/java/com/iryontech/agenda/
 
 ---
 
+## Telas do Aplicativo
+
+| Início | Agenda | Clientes |
+| :---: | :---: | :---: |
+| ![Início](docs/screenshots/01_inicio.jpg) | ![Agenda](docs/screenshots/02_agenda.jpg) | ![Clientes](docs/screenshots/03_clientes.jpg) |
+
+| Histórico | Configurações |
+| :---: | :---: |
+| ![Histórico](docs/screenshots/04_historico.jpg) | ![Configurações](docs/screenshots/05_configuracoes.jpg) |
+
+---
+
 ## Como Compilar e Testar
 
 Pré-requisitos: **JDK 17** e **Android SDK (API 35)**.
